@@ -44,7 +44,7 @@
 /* DEBUG UATR Definition */
 #ifndef DEBUG
 #if defined(CH32V005) || defined(CH32V006) || defined(CH32V007_M007)
-#define DEBUG   DEBUG_UART2_Remap3
+#define DEBUG   DEBUG_UART1_NoRemap
 #else
 #define DEBUG   DEBUG_UART1_NoRemap
 #endif
@@ -61,7 +61,6 @@
 void Delay_Init(void);
 void Delay_Us(uint32_t n);
 void Delay_Ms(uint32_t n);
-void USART_Printf_Init(uint32_t baudrate);
 void SDI_Printf_Enable(void);
 
 #ifdef __cplusplus
